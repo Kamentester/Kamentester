@@ -6,7 +6,11 @@ I like small tools with a clear purpose, explanations you can follow, and tests 
 
 ## On the workbench
 
-I’m sharing [eigen-state](https://github.com/Kamentester/eigen-state), a local checker for file-handle lifecycles and state changes in Python, JavaScript, and TypeScript. It helps trace paths where an early return skips cleanup or a handle gets used after closing, giving you a concrete case to investigate and test.
+[Memory](https://github.com/Kamentester/memory) helps an AI agent pick up where you left off. Say the client cuts the budget halfway through a proposal. Your agent can trace which steps depended on the old figure and show you what needs another look.
+
+[Knowledge Engine](https://github.com/Kamentester/knowledge-engine-consulting) gives you and your agent a local workspace for consulting projects. If invoices keep getting paid late, a book might suggest where to look for a bottleneck. Your approval policy and payment records help you check what actually happens. You can follow each citation back to the passage it came from.
+
+[eigen-state](https://github.com/Kamentester/eigen-state) checks how Python, JavaScript, and TypeScript code opens, uses, and closes files. My favourite case is the early return that skips cleanup. It’s easy to miss when you’re reading the function from top to bottom.
 
 ## Working with me
 
