@@ -6,6 +6,8 @@ I like small tools with a clear purpose, explanations you can follow, and tests 
 
 ## On the workbench
 
+[Weave](https://github.com/Kamentester/Weave-Terminal) is a personal AI assistant for Mac. By Friday, you’ve compared six venues for a school trip and forgotten why you ruled out the museum on Monday. Ask Weave to find the original note in your conversation. It turns out the lift will be out of service. Could you go a week later?
+
 [Memory](https://github.com/Kamentester/memory) helps an AI agent pick up where you left off. Say the client cuts the budget halfway through a proposal. Your agent can trace which steps depended on the old figure and show you what needs another look.
 
 [Knowledge Engine](https://github.com/Kamentester/knowledge-engine-consulting) gives you and your agent a local workspace for consulting projects. If invoices keep getting paid late, a book might suggest where to look for a bottleneck. Your approval policy and payment records help you check what actually happens. You can follow each citation back to the passage it came from.
